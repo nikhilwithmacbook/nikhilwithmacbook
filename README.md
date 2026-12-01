@@ -15,12 +15,12 @@
 
 
 ## 🧠 My Focus Areas
-- 1. Mobile Development
-- 2. Backend Development
-- 3. Web Development
-- 4. AI/ML Research
-- 5. Open Source Contribution
-- 6. SaaS & Product Development
+- Mobile Development
+- Backend Development
+- Web Development
+- AI/ML Research
+- Open Source Contribution
+- SaaS & Product Development
 
 
 ## 📊 GitHub Stats & Trophies
